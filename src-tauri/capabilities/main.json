@@ -1,0 +1,11 @@
+{
+  "identifier": "main",
+  "description": "Zenit main observation window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default", "core:window:allow-start-dragging", "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize", "core:window:allow-close", "core:window:allow-set-fullscreen",
+    "core:window:allow-set-always-on-top", "core:window:allow-is-minimized", "core:window:allow-is-visible",
+    "autostart:default"
+  ]
+}
